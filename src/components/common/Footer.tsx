@@ -77,13 +77,13 @@ const Footer: React.FC = () => {
                   color: "white",
                 }}
               >
-                Journal of Khwarazm Information Technologies
+                Journal of Computer Science & Innovative Technologies
               </Typography>
               <Typography
                 variant="caption"
                 sx={{ opacity: 0.9, display: "block", color: "white" }}
               >
-                Xorazm axborot texnologiyalari jurnali
+               {t("header.footer")}
               </Typography>
             </Box>
           </Box>

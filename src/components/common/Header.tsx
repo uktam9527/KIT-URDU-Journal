@@ -117,7 +117,7 @@ const Header: React.FC = () => {
                 variant={isMobile ? "subtitle2" : "h6"}
                 sx={{ fontWeight: "bold" }}
               >
-                Journal of Khorezm Information Technologies
+                Journal of Computer Science & Innovative Technologies
               </Typography>
               <Typography variant="inherit" color="text.secondary">
                  {t("header.subtitle")}

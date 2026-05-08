@@ -12,18 +12,19 @@
     "dashboard": "Kabinet",
     "logout": "Chiqish"
   },
-  "common": {
+  "common": { 
     "language": "Til",
     "actions": "Amallar",
     "view": "Ko‘rish"
   },
    "header": {
-    "subtitle": "Xorazm axborot texnologiyalari jurnali"
+    "subtitle": "Kompyuter fanlari va innovatsion texnologiyalar jurnali",
+    "footer": "Kompyuter fanlari va innovatsion texnologiyalar jurnali"
   },
   "home": {
     "hero": {
-      "title": "Journal of Khwarazm Information Technologies",
-      "subtitle": "Abu Rayhon Beruniy nomidagi Urganch davlat universiteti “Xorazm axborot texnologiyalari” jurnali ilmiy tadqiqotlar va innovatsiyalarni qo'llab-quvvatlashga bag'ishlangan",
+      "title": "Journal of Computer Science & Innovative Technologies",
+      "subtitle": "Abu Rayhon Beruniy nomidagi Urganch davlat universiteti \"Kompyuter fanlari va innovatsion texnologiyalar jurnali\" jurnali ilmiy tadqiqotlar va innovatsiyalarni qo'llab-quvvatlashga bag'ishlangan",
       "button": "Batafsil"
     }
   },

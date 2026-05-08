@@ -18,12 +18,13 @@
     "view": "View"
   },
   "header": {
-    "subtitle": "Journal of Khorezm Information Technologies"
+    "subtitle": "Journal of Computer Science & Innovative Technologies",
+    "footer": "Journal of Computer Science & Innovative Technologies"
   },
   "home": {
     "hero": {
-      "title": "Journal of Khwarazm Information Technologies",
-      "subtitle": "The Journal of Khwarazm Information Technologies at Urgench State University named after Abu Rayhan Beruni is dedicated to supporting scientific research and innovation",
+      "title": "Journal of Computer Science & Innovative Technologies",
+      "subtitle": "The Journal of Computer Science & Innovative Technologies at Urgench State University named after Abu Rayhan Beruni is dedicated to supporting scientific research and innovation",
       "button": "Learn More"
     }
   },
