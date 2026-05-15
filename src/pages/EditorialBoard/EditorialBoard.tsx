@@ -1,12 +1,12 @@
 import React from 'react';
-import { Container, Typography, Box, Paper, Avatar, Link as MuiLink } from '@mui/material';
+import { Container, Typography, Box, Paper } from '@mui/material';
 import { EDITORIAL_MEMBERS } from '../../utils/mockData';
 import CustomBreadcrumbs from '../../components/ui/Breadcrumbs';
-import PersonIcon from '@mui/icons-material/Person';
-import DescriptionIcon from '@mui/icons-material/Description';
-import EmailIcon from '@mui/icons-material/Email';
-import PhoneIcon from '@mui/icons-material/Phone';
-import PublicIcon from '@mui/icons-material/Public';
+// import PersonIcon from '@mui/icons-material/Person';
+// import DescriptionIcon from '@mui/icons-material/Description';
+// import EmailIcon from '@mui/icons-material/Email';
+// import PhoneIcon from '@mui/icons-material/Phone';
+// import PublicIcon from '@mui/icons-material/Public';
 // import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown';
 
 interface EditorialMember {
@@ -20,9 +20,9 @@ interface EditorialMember {
     phone?: string;
 }
 
-const DEFAULT_AVATAR = 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png';
+//const DEFAULT_AVATAR = 'https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png';
 
-const ScientificMemberCard: React.FC<{ member: EditorialMember; roleType: 'Chief' | 'Member' }> = ({ member, roleType }) => {
+const ScientificMemberCard: React.FC<{ member: EditorialMember; roleType: 'Chief' | 'Member' }> = ({ roleType }) => {
     const isChief = roleType === 'Chief';
 
     const avatarSize = isChief ? 170 : 120;
@@ -57,7 +57,7 @@ const ScientificMemberCard: React.FC<{ member: EditorialMember; roleType: 'Chief
                     textAlign: 'center',
                 }}
             >
-                <Avatar
+                {/* <Avatar
                     alt={member.fullName}
                     src={member.imageUrl ? member.imageUrl : DEFAULT_AVATAR}
                     sx={{
@@ -70,9 +70,9 @@ const ScientificMemberCard: React.FC<{ member: EditorialMember; roleType: 'Chief
                     onError={(e: React.SyntheticEvent<HTMLImageElement, Event>) => {
                         e.currentTarget.src = DEFAULT_AVATAR;
                     }}
-                />
+                /> */}
             </Box>
-
+{/* 
             <Box sx={{ flexGrow: 1, width: '100%', textAlign: { xs: 'center', sm: 'left' } }}>
                 {isChief && (
                     <Typography
@@ -119,7 +119,7 @@ const ScientificMemberCard: React.FC<{ member: EditorialMember; roleType: 'Chief
                         </Box>
                     </Box>
                 )}
-            </Box>
+            </Box> */}
         </Paper>
     );
 };
