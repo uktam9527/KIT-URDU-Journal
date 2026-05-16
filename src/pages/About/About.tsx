@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import {
+  
   Container,
   Typography,
   Box,
@@ -51,17 +52,17 @@ const About: React.FC = () => {
   const organizationalInfo = [
     {
       label: t("about.org.editor"),
-      value: "Ismoilov Shukurulloh Habibulla o‘g‘li",
+      value: "...",
     },
     {
       label: t("about.org.secretary"),
-      value: "Mengliyev Davlatyor Baxtiyarovich",
+      value: "...",
     },
     {
       label: t("about.org.address"),
-      value: "Urganch shahri, Al - Хorazmiy ko‘chasi, 110",
+      value: "Urganch shahar, Hamid Olimjon ko‘chasi, 14-uy",
     },
-    { label: t("about.org.index"), value: "210100" },
+    { label: t("about.org.index"), value: "220100" },
     { label: t("about.org.phone"), value: "+99(897)-090-95-27" },
   ];
 

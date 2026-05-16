@@ -8,9 +8,9 @@ import UsefulLinks from '../../components/common/UsefulLinks';
 import { useTranslation } from "react-i18next"; // 🔥
 
 const CONTACT_INFO = {
-    address: "220100. Urganch sh., Al - Хorazmiy ko‘chasi, 110.",
+    address: "Urganch shahar, 220100, Hamid Olimjon ko‘chasi, 14-uy",
     phone: "+99 897 090 95 27",
-    email: "kitjournal@urdu.uz"
+    email: "citjournal@urdu.uz"
 };
 
 const TELEGRAM_BOT_TOKEN = '7701762434:AAFum6dli-GRi3QuqfKjsOg3NkDkno11b7Q';
@@ -160,14 +160,17 @@ const Contacts: React.FC = () => {
 
                         <Box sx={{ mt: 3, borderRadius: 1, overflow: 'hidden' }}>
                             <iframe
-                                title="map"
-                                src="https://www.google.com/maps/embed?pb=!1m18..."
+                                title="Google Map"
+                                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d20084.63281932669!2d60.60581049699246!3d41.55628908643414!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x41dfc923621b9ad1%3A0x3ecae3ad4fa60ac6!2sUrganch%20Davlat%20Universiteti!5e0!3m2!1suz!2sus!4v1778912467095!5m2!1suz!2sus"
                                 width="100%"
                                 height="300"
                                 style={{ border: 0 }}
                                 loading="lazy"
+                                allowFullScreen
+                                referrerPolicy="no-referrer-when-downgrade"
                             />
                         </Box>
+                        
                     </Paper>
                 </Box>
             </Box>

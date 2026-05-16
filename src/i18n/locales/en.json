@@ -90,12 +90,12 @@
     "mission": "The scientific and methodological journal of Urgench State University named after Abu Rayhan Beruni, \"Journal of Khwarazm Information Technologies\", was founded in 2024. Our main goal is to create an effective platform for the exchange of scientific experience among national and international researchers. The journal is aimed at publishing the most актуal results of fundamental and applied research and serves as a prestigious scientific publication based on Open Access principles, meeting national and international academic standards.\n\nThe primary objective of the journal is to promote the exchange of scientific knowledge and to create a high-quality platform for collaboration among local and international scientists, researchers, professors, and young specialists.\n\nWe aim to implement the following strategic objectives:\n\n1. Ensuring Quality and Integrity: To guarantee that all published articles meet strict requirements of scientific novelty, relevance, and methodological rigor. All submitted works undergo a double-blind peer review process to ensure objectivity and maintain high-quality standards. To ensure transparency and efficiency in the publication process.\n\n2. Building a Scientific-Practical Bridge: To direct fundamental scientific results in the fields of information technologies, digital economy, and computer science towards the socio-economic development of our country. To serve as a strong bridge between research and practical implementation in education and industry.\n\n3. International Integration: To strengthen the position of Uzbekistan’s IT science at the international level by preparing the journal for inclusion in prestigious databases such as Scopus and Web of Science. To improve publishing practices based on international standards (e.g., DOI, ORCID).\n\n4. Adherence to Academic Ethics: To strictly promote and enforce the prevention of plagiarism, falsification, and other ethical violations in publications. To continuously promote and monitor compliance with national and international standards of research ethics and authorship rights.\n\nIn addition, the journal contributes to strengthening connections with the scientific community by promoting achievements in education, science, and culture in Uzbekistan.",
     "fieldsTitle": "Scientific fields published in the journal:",
     "scienceFields": [
-      "Programming technologies and algorithms",
-      "Infocommunication technologies",
-      "Artificial intelligence and digital technologies",
-      "Cryptography and data protection",
-      "Communication and network technologies",
-      "Intelligent systems and computational linguistics"
+      "Information systems management, IOT va AI technologies",
+      "Software engineering and Data science",
+      "Information technologies in education",
+      "Communication, networking and radio technologies",
+      "Cryptography and data protection technologies"
+
     ],
     "certificateBtn": "View Certificate PDF",
     "certificateTitle": "Journal Certificate",
