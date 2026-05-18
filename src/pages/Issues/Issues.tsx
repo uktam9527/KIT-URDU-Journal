@@ -65,6 +65,11 @@ const Issues: React.FC = () => {
     setPdfTitle("");
   };
 
+  // const openPDF = (): void => {
+  //     // Yangi tabda ochish
+  //     window.open(pdfUrl, "_blank");
+  //   };
+
   return (
     <Container maxWidth="lg" sx={{ py: 4 }}>
       <CustomBreadcrumbs currentPage={t("issues.pageTitle")} />

@@ -24,13 +24,13 @@ const About: React.FC = () => {
 
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [currentPdfUrl, setCurrentPdfUrl] = useState("");
-  const [currentPdfTitle, setCurrentPdfTitle] = useState("");
+  //const [currentPdfTitle, setCurrentPdfTitle] = useState("");
 
-  const handleOpenModal = (url: string, title: string) => {
-    setCurrentPdfUrl(url);
-    setCurrentPdfTitle(title);
-    setIsModalOpen(true);
-  };
+  // const handleOpenModal = (url: string, title: string) => {
+  //   setCurrentPdfUrl(url);
+  //   setCurrentPdfTitle(title);
+  //   setIsModalOpen(true);
+  // };
 
   const handleCloseModal = () => {
     setIsModalOpen(false);
@@ -41,9 +41,14 @@ const About: React.FC = () => {
   const GUVOHNOMA_URL = window.location.origin + "/pdfs/journal-guvohnoma.pdf";
   const JOURNAL_COVER_IMG = "img_1.png";
 
-  const handleOpenCertificate = () => {
-    handleOpenModal(GUVOHNOMA_URL, t("about.certificateTitle"));
-  };
+  // const handleOpenCertificate = () => {
+  //   handleOpenModal(GUVOHNOMA_URL, t("about.certificateTitle"));
+  // };
+
+    const openPDF = (): void => {
+      // Yangi tabda ochish
+      window.open(GUVOHNOMA_URL, "_blank");
+    };
 
   const scienceFields = t("about.scienceFields", {
     returnObjects: true,
@@ -129,7 +134,7 @@ const About: React.FC = () => {
               variant="contained"
               startIcon={<DescriptionIcon />}
               fullWidth
-              onClick={handleOpenCertificate}
+              onClick={openPDF}
             >
               {t("about.certificateBtn")}
             </Button>
@@ -160,7 +165,7 @@ const About: React.FC = () => {
         open={isModalOpen}
         onClose={handleCloseModal}
         pdfUrl={currentPdfUrl}
-        title={currentPdfTitle}
+        title={''}
       />
     </Container>
   );

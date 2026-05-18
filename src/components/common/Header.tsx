@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   AppBar,
   Toolbar,
@@ -31,6 +31,7 @@ const Header: React.FC = () => {
   const isSmallDesktop = useMediaQuery(theme.breakpoints.down("lg"));
   const isMobile = useMediaQuery(theme.breakpoints.down("md"));
   const location = useLocation();
+    
 
   const navItems = [
     { name: t("nav.about"), path: "/about" },
@@ -65,8 +66,10 @@ const Header: React.FC = () => {
     window.location.href = "/";
   };
 
+  const [selectedLang, setSelectedLang] = useState<string>("uz");
   const changeLang = (lang: string) => {
     i18n.changeLanguage(lang);
+    setSelectedLang(lang)
     closeLangMenu();
   };
 
@@ -171,7 +174,7 @@ const Header: React.FC = () => {
 
                 <MenuItem onClick={openLangMenu}>
                   <LanguageIcon sx={{ mr: 1 }} />
-                  {t("common.language")}
+                  {t("common.language")}                  
                 </MenuItem>
               </Menu>
             </Box>
@@ -196,15 +199,20 @@ const Header: React.FC = () => {
                 </Button>
               ))}
 
+              {/* ---------Login section---------- */}
+
               {!user && (
                 <IconButton component={Link} to="/login" sx={{ ml: 1 }}>
-                  <LoginIcon />
+                  <LoginIcon sx={{ color: "#3f9efdff" }}/>
                 </IconButton>
               )}
 
-              <IconButton onClick={openLangMenu} sx={{ ml: 1 }}>
-                <LanguageIcon />
-              </IconButton>
+              <Button > 
+                <IconButton onClick={openLangMenu} sx={{ ml: 1 }}>
+                  <LanguageIcon sx={{ color: "#004992ff" }}/>
+                </IconButton>
+                {selectedLang.toUpperCase()} 
+                </Button>
 
               <Menu
                 anchorEl={langAnchor}
